@@ -1,0 +1,33 @@
+<Solution>
+  <Folder Name="/Chat/">
+    <Project Path="Chat/ChatService.Chat.API/ChatService.Chat.API.csproj" />
+    <Project Path="Chat/ChatService.Chat.Application/ChatService.Chat.Application.csproj" />
+    <Project Path="Chat/ChatService.Chat.Domain/ChatService.Chat.Domain.csproj" />
+    <Project Path="Chat/ChatService.Chat.Infrastructure/ChatService.Chat.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Gateway/">
+    <Project Path="Gateway/ChatService.Gateway.API/ChatService.Gateway.API.csproj" />
+  </Folder>
+  <Folder Name="/Identity/">
+    <Project Path="Identity/ChatService.Identity.API/ChatService.Identity.API.csproj" />
+    <Project Path="Identity/ChatService.Identity.Application/ChatService.Identity.Application.csproj" />
+    <Project Path="Identity/ChatService.Identity.Domain/ChatService.Identity.Domain.csproj" />
+    <Project Path="Identity/ChatService.Identity.Infrastructure/ChatService.Identity.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Notification/">
+    <Project Path="Notification/ChatService.Notification.Application/ChatService.Notification.Application.csproj" />
+    <Project Path="Notification/ChatService.Notification.Infrastructure/ChatService.Notification.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Presence/">
+    <Project Path="Presence/ChatService.Presence.API/ChatService.Presence.API.csproj" />
+    <Project Path="Presence/ChatService.Presence.Infrastructure/ChatService.Presence.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Realtime/">
+    <Project Path="Realtime/ChatService.Realtime.API/ChatService.Realtime.API.csproj" />
+    <Project Path="Realtime/ChatService.Realtime.Application/ChatService.Realtime.Application.csproj" />
+  </Folder>
+  <Folder Name="/Worker/">
+    <Project Path="Worker/ChatService.Worker.Application/ChatService.Worker.Application.csproj" />
+    <Project Path="Worker/ChatService.Worker.Infrastructure/ChatService.Worker.Infrastructure.csproj" />
+  </Folder>
+</Solution>
