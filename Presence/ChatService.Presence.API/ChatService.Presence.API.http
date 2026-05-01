@@ -1,0 +1,6 @@
+@ChatService.Presence.API_HostAddress = http://localhost:5049
+
+GET {{ChatService.Presence.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

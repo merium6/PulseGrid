@@ -1,0 +1,6 @@
+@ChatService.Gateway.API_HostAddress = http://localhost:5240
+
+GET {{ChatService.Gateway.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
