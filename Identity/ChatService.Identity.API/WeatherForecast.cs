@@ -1,4 +1,4 @@
-namespace ChatService.Gateway.API
+namespace ChatService.Identity.API
 {
     public class WeatherForecast
     {

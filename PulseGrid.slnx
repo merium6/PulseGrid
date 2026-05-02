@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/BuildingBlocks/">
+    <Project Path="BuildingBlocks/PulseGrid.AspNetCore.Keycloak/PulseGrid.AspNetCore.Keycloak.csproj" />
+  </Folder>
   <Folder Name="/Chat/">
     <Project Path="Chat/ChatService.Chat.API/ChatService.Chat.API.csproj" />
     <Project Path="Chat/ChatService.Chat.Application/ChatService.Chat.Application.csproj" />
