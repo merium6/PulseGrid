@@ -6,8 +6,4 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
-  <ItemGroup>
-    <ProjectReference Include="..\ChatService.Identity.Domain\ChatService.Identity.Domain.csproj" />
-  </ItemGroup>
-
 </Project>

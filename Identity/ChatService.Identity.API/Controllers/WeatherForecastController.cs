@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace ChatService.Gateway.API.Controllers
+namespace ChatService.Identity.API.Controllers
 {
     [ApiController]
     [Route("[controller]")]
