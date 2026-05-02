@@ -5,6 +5,7 @@ using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Http;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Options;
 using Microsoft.IdentityModel.Tokens;
 
@@ -53,6 +54,21 @@ public static class PulseGridKeycloakExtensions
         });
 
         return services;
+    }
+
+    /// <summary>
+    /// In Development only: maps <c>/</c> to redirect (default <c>/swagger</c>) so a browser opened at the site root does not get 401 from the auth fallback policy.
+    /// </summary>
+    public static WebApplication MapPulseGridDevelopmentOpenApiRootRedirect(
+        this WebApplication app,
+        string openApiRelativeUrl = "/swagger")
+    {
+        if (app.Environment.IsDevelopment())
+        {
+            app.MapGet("/", () => Results.Redirect(openApiRelativeUrl)).AllowAnonymous();
+        }
+
+        return app;
     }
 
     /// <summary>

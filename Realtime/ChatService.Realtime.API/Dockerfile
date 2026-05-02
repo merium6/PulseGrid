@@ -12,6 +12,7 @@ EXPOSE 8081
 FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
 ARG BUILD_CONFIGURATION=Release
 WORKDIR /src
+COPY ["BuildingBlocks/PulseGrid.AspNetCore.Keycloak/PulseGrid.AspNetCore.Keycloak.csproj", "BuildingBlocks/PulseGrid.AspNetCore.Keycloak/"]
 COPY ["Realtime/ChatService.Realtime.API/ChatService.Realtime.API.csproj", "Realtime/ChatService.Realtime.API/"]
 RUN dotnet restore "./Realtime/ChatService.Realtime.API/ChatService.Realtime.API.csproj"
 COPY . .
