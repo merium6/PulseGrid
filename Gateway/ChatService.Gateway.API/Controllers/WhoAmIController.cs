@@ -17,6 +17,7 @@ public sealed class WhoAmIController : ControllerBase
         var preferred = User.FindFirstValue("preferred_username");
         return Ok(new
         {
+            service = "ChatService.Gateway.API",
             sub,
             preferred_username = preferred,
             claims = User.Claims.Select(c => new { c.Type, c.Value }).ToList()
