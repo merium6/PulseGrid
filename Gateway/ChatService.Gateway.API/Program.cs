@@ -1,10 +1,11 @@
 using PulseGrid.AspNetCore.Keycloak;
+using PulseGrid.AspNetCore.Swagger;
 using Yarp.ReverseProxy;
 
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
-builder.Services.AddOpenApi();
+builder.Services.AddPulseGridSwagger("ChatService.Gateway.API");
 
 builder.Services.AddPulseGridKeycloakAuthentication(builder.Configuration);
 
@@ -16,10 +17,15 @@ var app = builder.Build();
 
 if (app.Environment.IsDevelopment())
 {
-    app.MapOpenApi().AllowAnonymous();
+    app.MapPulseGridDevelopmentOpenApiRootRedirect();
 }
 
 app.UseHttpsRedirection();
+
+if (app.Environment.IsDevelopment())
+{
+    app.UsePulseGridSwagger();
+}
 
 app.UseAuthentication();
 app.UseAuthorization();
